@@ -34,6 +34,7 @@ def main():
     excuse = check_excuse(LINE)
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     OUTPUT_FILE.write_text(excuse + "\n", encoding="utf-8")
+    # The sock stays in the machine; the confession goes to the judge.
     print(f"washing machine confessed in {len(excuse)} characters")
 
 
