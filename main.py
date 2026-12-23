@@ -1,7 +1,7 @@
 import os
 
 LINE = (
-    "I kept your left navy sock, the one with the hole in the toe — "
+    "I kept your left navy sock on delicates, the one with the hole — "
     "you left wet towels rotting in me for two days, so call it rent."
 )
 
